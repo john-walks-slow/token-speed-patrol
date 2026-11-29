@@ -501,6 +501,10 @@
     "OpenRouter/inclusionai/ling-3.2-flash:free": {
       "consecutive_failures": 1,
       "last_error": "HTTP 429: Provider returned error"
+    },
+    "OpenRouter/particle-ai/particle-1:free": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 429: Provider returned error"
     }
   }
 }
