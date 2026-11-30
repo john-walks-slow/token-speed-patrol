@@ -501,6 +501,10 @@
     "OpenRouter/inclusionai/ling-3.2-flash:free": {
       "consecutive_failures": 1,
       "last_error": "HTTP 429: Provider returned error"
+    },
+    "ModelScope/XingChen-AGI/Xing4.1-Preview": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
     }
   }
 }
