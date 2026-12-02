@@ -503,12 +503,20 @@
       "last_error": "HTTP 429: Provider returned error"
     },
     "ModelScope/XingChen-AGI/Xing4.1-Preview": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
     },
     "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
+      "consecutive_failures": 2,
+      "last_error": "HTTP 529"
+    },
+    "OpenRouter/nvidia/nemotron-3-ultra-550b-a55b:free": {
       "consecutive_failures": 1,
-      "last_error": "ReadTimeout"
+      "last_error": "HTTP 503: Provider returned error"
+    },
+    "OpenRouter/scaledown/toolcall:free": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 400: The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
     }
   }
 }
