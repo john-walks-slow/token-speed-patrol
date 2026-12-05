@@ -508,24 +508,17 @@
       "blacklisted_at": "2026-12-03T08:14:30.044931+00:00"
     },
     "OpenRouter/scaledown/toolcall:free": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 400: The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
-    },
-    "OpenRouter/particle-ai/particle-1:free": {
-      "consecutive_failures": 2,
-      "last_error": "HTTP 429: Provider returned error"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 400: The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",
+      "blacklisted_at": "2026-12-05T01:21:41.391254+00:00"
     },
     "ModelScope/Qwen/Qwen4-35B-A3B": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
     },
-    "Groq/qwen/qwen3.8-27b": {
+    "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 429: Request too large for model `qwen/qwen3.8-27b` in organization `org_01khncp078fgarx3mz48ze2dh2` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1024. The r"
-    },
-    "OpenRouter/baidu/ernie-5.5-flash-preview:free": {
-      "consecutive_failures": 1,
-      "last_error": "HTTP 429: Provider returned error"
+      "last_error": "HTTP 503"
     }
   }
 }
