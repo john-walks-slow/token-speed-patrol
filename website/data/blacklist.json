@@ -513,16 +513,17 @@
       "blacklisted_at": "2026-12-05T01:21:41.391254+00:00"
     },
     "ModelScope/Qwen/Qwen4-35B-A3B": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco",
+      "blacklisted_at": "2026-12-05T20:54:22.727674+00:00"
     },
-    "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
-      "consecutive_failures": 2,
-      "last_error": "HTTP 503"
-    },
-    "OpenRouter/particle-ai/particle-1:free": {
+    "NVIDIA NIM/perplexity-ai/pplx-decider-v1.3": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 429: Provider returned error"
+      "last_error": "HTTP 404"
+    },
+    "OpenRouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 502: Provider returned error"
     }
   }
 }
