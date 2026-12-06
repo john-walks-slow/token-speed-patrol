@@ -518,12 +518,12 @@
       "blacklisted_at": "2026-12-05T20:54:22.727674+00:00"
     },
     "NVIDIA NIM/perplexity-ai/pplx-decider-v1.3": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "HTTP 404"
     },
-    "OpenRouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+    "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 502: Provider returned error"
+      "last_error": "HTTP 503"
     }
   }
 }
