@@ -523,12 +523,20 @@
       "blacklisted_at": "2026-12-07T03:49:44.435374+00:00"
     },
     "OpenRouter/particle-ai/particle-1:free": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 429: Provider returned error"
     },
-    "Groq/qwen/qwen3.8-27b": {
+    "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 429: Request too large for model `qwen/qwen3.8-27b` in organization `org_01khncp078fgarx3mz48ze2dh2` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1024. The r"
+      "last_error": "HTTP 503"
+    },
+    "ModelScope/XingChen-AGI/Xing4.0-29B-A4B": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/XingChen-AGI/Xing4.0-29B-Intent": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
     }
   }
 }
