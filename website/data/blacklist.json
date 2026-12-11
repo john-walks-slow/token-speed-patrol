@@ -528,20 +528,22 @@
       "blacklisted_at": "2026-12-09T21:43:20.776316+00:00"
     },
     "ModelScope/XingChen-AGI/Xing4.0-29B-A4B": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco",
+      "blacklisted_at": "2026-12-11T23:59:03.032033+00:00"
     },
     "ModelScope/XingChen-AGI/Xing4.0-29B-Intent": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco",
+      "blacklisted_at": "2026-12-11T23:59:03.032033+00:00"
     },
-    "OpenRouter/liquid/lfm-3-1.7b:free": {
-      "consecutive_failures": 2,
-      "last_error": "HTTP 429: Provider returned error"
-    },
-    "Groq/qwen/qwen3.8-27b": {
+    "NVIDIA NIM/nvidia/nemotron-3.5-lightning-30b-a3b": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 429: Request too large for model `qwen/qwen3.8-27b` in organization `org_01khncp078fgarx3mz48ze2dh2` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1024. The r"
+      "last_error": "ReadTimeout"
+    },
+    "Cloudflare Workers AI/@cf/cloudflare/clef-2": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 400"
     }
   }
 }
