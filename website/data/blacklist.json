@@ -537,13 +537,17 @@
       "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco",
       "blacklisted_at": "2026-12-11T23:59:03.032033+00:00"
     },
-    "NVIDIA NIM/nvidia/nemotron-3.5-lightning-30b-a3b": {
-      "consecutive_failures": 1,
-      "last_error": "ReadTimeout"
-    },
     "Cloudflare Workers AI/@cf/cloudflare/clef-2": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "HTTP 400"
+    },
+    "Groq/qwen/qwen3.8-27b": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 429: Request too large for model `qwen/qwen3.8-27b` in organization `org_01khncp078fgarx3mz48ze2dh2` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1024. The r"
+    },
+    "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 503"
     }
   }
 }
