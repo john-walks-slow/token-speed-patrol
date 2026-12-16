@@ -548,27 +548,27 @@
       "blacklisted_at": "2026-12-16T03:57:13.091615+00:00"
     },
     "OpenRouter/~z-ai/glm-latest:free": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 429: Provider returned error"
     },
     "OpenRouter/z-ai/glm-5.3:free": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 429: Provider returned error"
     },
     "Cloudflare Workers AI/@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_error": "HTTP 403"
     },
     "ModelScope/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
     },
     "NVIDIA NIM/nvidia/nemotron-3.5-decision-8b": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "HTTP 404"
     },
     "OpenRouter/scaledown/toolcall-fast:free": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "HTTP 400: The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
     }
   }
