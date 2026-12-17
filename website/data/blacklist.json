@@ -558,20 +558,18 @@
       "blacklisted_at": "2026-12-17T06:35:18.025987+00:00"
     },
     "NVIDIA NIM/nvidia/nemotron-3.5-decision-8b": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 404"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 404",
+      "blacklisted_at": "2026-12-17T13:48:12.671602+00:00"
     },
     "OpenRouter/scaledown/toolcall-fast:free": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 400: The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 400: The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",
+      "blacklisted_at": "2026-12-17T13:48:12.671602+00:00"
     },
-    "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
-      "consecutive_failures": 2,
-      "last_error": "HTTP 503"
-    },
-    "OpenRouter/z-ai/glm-5.3:free": {
+    "NVIDIA NIM/minimaxai/minimax-m3.1-flash": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 429: Provider returned error"
+      "last_error": "ReadTimeout"
     }
   }
 }
