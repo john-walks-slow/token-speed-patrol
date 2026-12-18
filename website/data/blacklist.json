@@ -566,6 +566,14 @@
       "consecutive_failures": 5,
       "last_error": "HTTP 400: The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",
       "blacklisted_at": "2026-12-17T13:48:12.671602+00:00"
+    },
+    "OpenRouter/~z-ai/glm-latest:free": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 429: Provider returned error"
+    },
+    "OpenRouter/z-ai/glm-5.3:free": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 429: Provider returned error"
     }
   }
 }
