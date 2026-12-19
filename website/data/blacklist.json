@@ -568,19 +568,19 @@
       "blacklisted_at": "2026-12-17T13:48:12.671602+00:00"
     },
     "OpenRouter/~z-ai/glm-latest:free": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 429: Provider returned error"
     },
     "OpenRouter/z-ai/glm-5.3:free": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 429: Provider returned error"
     },
     "NVIDIA NIM/minimaxai/minimax-m3.1-flash": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_error": "ReadTimeout"
     },
     "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_error": "ReadTimeout"
     }
   }
