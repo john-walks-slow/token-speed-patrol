@@ -578,23 +578,25 @@
       "blacklisted_at": "2026-12-19T18:54:07.005073+00:00"
     },
     "NVIDIA NIM/minimaxai/minimax-m3.1-flash": {
-      "consecutive_failures": 4,
-      "last_error": "ReadTimeout"
+      "consecutive_failures": 5,
+      "last_error": "ReadTimeout",
+      "blacklisted_at": "2026-12-19T23:34:57.801103+00:00"
     },
     "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
-      "consecutive_failures": 4,
-      "last_error": "ReadTimeout"
+      "consecutive_failures": 5,
+      "last_error": "ReadTimeout",
+      "blacklisted_at": "2026-12-19T23:34:57.801103+00:00"
     },
     "NVIDIA NIM/nvidia/nemotron-3-ultra-550b-a55b": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "HTTP 400"
     },
     "OpenRouter/nvidia/nemotron-3-ultra-550b-a55b:free": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "HTTP 400: Provider returned error"
     },
     "OpenRouter/prime-intellect/intellect-4:free": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "HTTP 429: Provider returned error"
     }
   }
