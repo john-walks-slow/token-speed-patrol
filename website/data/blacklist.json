@@ -568,20 +568,34 @@
       "blacklisted_at": "2026-12-17T13:48:12.671602+00:00"
     },
     "OpenRouter/~z-ai/glm-latest:free": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 429: Provider returned error"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 429: Provider returned error",
+      "blacklisted_at": "2026-12-19T18:54:07.005073+00:00"
     },
     "OpenRouter/z-ai/glm-5.3:free": {
-      "consecutive_failures": 4,
-      "last_error": "HTTP 429: Provider returned error"
+      "consecutive_failures": 5,
+      "last_error": "HTTP 429: Provider returned error",
+      "blacklisted_at": "2026-12-19T18:54:07.005073+00:00"
     },
     "NVIDIA NIM/minimaxai/minimax-m3.1-flash": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "ReadTimeout"
     },
     "NVIDIA NIM/moonshotai/kimi-k3.1-pro": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "ReadTimeout"
+    },
+    "NVIDIA NIM/nvidia/nemotron-3-ultra-550b-a55b": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 400"
+    },
+    "OpenRouter/nvidia/nemotron-3-ultra-550b-a55b:free": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 400: Provider returned error"
+    },
+    "OpenRouter/prime-intellect/intellect-4:free": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 429: Provider returned error"
     }
   }
 }
