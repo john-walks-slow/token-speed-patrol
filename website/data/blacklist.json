@@ -588,16 +588,20 @@
       "blacklisted_at": "2026-12-19T23:34:57.801103+00:00"
     },
     "NVIDIA NIM/nvidia/nemotron-3-ultra-550b-a55b": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 400"
     },
     "OpenRouter/nvidia/nemotron-3-ultra-550b-a55b:free": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 400: Provider returned error"
     },
     "OpenRouter/prime-intellect/intellect-4:free": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_error": "HTTP 429: Provider returned error"
+    },
+    "Groq/qwen/qwen3.8-27b": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 429: Request too large for model `qwen/qwen3.8-27b` in organization `org_01khncp078fgarx3mz48ze2dh2` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1024. The r"
     }
   }
 }
