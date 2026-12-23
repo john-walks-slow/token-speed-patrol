@@ -602,9 +602,9 @@
       "last_error": "HTTP 429: Provider returned error",
       "blacklisted_at": "2026-12-20T18:49:42.616555+00:00"
     },
-    "NVIDIA NIM/thinkingmachines/inkling-2-mini": {
+    "NVIDIA NIM/qwen/qwen4-35b-a3b": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 503: content safety screening is temporarily unavailable"
+      "last_error": "ReadTimeout"
     }
   }
 }
