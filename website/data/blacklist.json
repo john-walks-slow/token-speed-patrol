@@ -602,13 +602,261 @@
       "last_error": "HTTP 429: Provider returned error",
       "blacklisted_at": "2026-12-20T18:49:42.616555+00:00"
     },
-    "NVIDIA NIM/thinkingmachines/inkling-2-mini": {
-      "consecutive_failures": 2,
-      "last_error": "HTTP 503: content safety screening is temporarily unavailable"
-    },
-    "Groq/qwen/qwen3.8-27b": {
+    "ModelScope/MiniMax/MiniMax-M1-80k:auto": {
       "consecutive_failures": 1,
-      "last_error": "HTTP 429: Request too large for model `qwen/qwen3.8-27b` in organization `org_01khncp078fgarx3mz48ze2dh2` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1024. The r"
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/MiniMax/MiniMax-M2.5:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/MiniMax/MiniMax-M2.7:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/MiniMax/MiniMax-M3:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/PaddlePaddle/ERNIE-4.5-0.3B-PT:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/PaddlePaddle/ERNIE-4.5-21B-A3B-PT:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/PaddlePaddle/ERNIE-4.5-300B-A47B-PT:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/Qwen/Qwen3.5-122B-A10B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/Qwen/Qwen3.5-27B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/Qwen/Qwen3.5-35B-A3B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/Qwen/Qwen3.5-397B-A17B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/Qwen/Qwen3.8-27B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/Qwen/Qwen3.8-Flash-Next:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/Qwen/Qwen4-35B-A3B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/Shanghai_AI_Laboratory/Intern-S1-Pro:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/Shanghai_AI_Laboratory/Intern-S1-mini:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/Shanghai_AI_Laboratory/Intern-S1:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/Shanghai_AI_Laboratory/Intern-S2-Preview:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/XGenerationLab/XiYanSQL-QwenCoder-32B-2412:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/XGenerationLab/XiYanSQL-QwenCoder-32B-2504:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/XiaomiMiMo/MiMo-V2-Flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/XiaomiMiMo/MiMo-V2.5-Pro:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/XingChen-AGI/Xing4.0-29B-A4B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/XingChen-AGI/Xing4.0-29B-Intent:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/XingChen-AGI/Xing4.1-Preview:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/ZhipuAI/AutoGLM-Phone-9B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/ZhipuAI/GLM-4.5:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/ZhipuAI/GLM-4.6:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/ZhipuAI/GLM-4.7-Flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/ZhipuAI/GLM-4.7:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/ZhipuAI/GLM-5.1:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/ZhipuAI/GLM-5.2:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/ZhipuAI/GLM-5.3-Flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/ZhipuAI/GLM-5.3:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/ZhipuAI/GLM-5.4:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/ZhipuAI/GLM-5:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/deepseek-ai/DeepSeek-R1-0528:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/deepseek-ai/DeepSeek-V4-Flash-0731:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/deepseek-ai/DeepSeek-V4-Flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/deepseek-ai/DeepSeek-V4-Pro-0813:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/deepseek-ai/DeepSeek-V4-Pro:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/deepseek-ai/DeepSeek-V4.1-Flash-1017:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/deepseek-ai/DeepSeek-V4.1-Flash-1214:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/deepseek-ai/DeepSeek-V4.1-Flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/early-access/EA-29B-A4B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/iic/GUI-Owl-7B:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/inclusionAI/Ling-2.6-1T:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/inclusionAI/Ling-2.6-flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/inclusionAI/Ling-3.0-flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/inclusionAI/Ring-2.6-1T:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/meituan-longcat/LongCat-Flash-Lite:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/mistralai/Mistral-Large-Instruct-2407:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/moonshotai/Kimi-K2.5:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/moonshotai/Kimi-K2.6:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/moonshotai/Kimi-K2.7-Code:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/moonshotai/Kimi-K3.1-Pro:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/moonshotai/Kimi-K3:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/nex-agi/Nex-N2.5-Pro:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/nex-agi/Nex-N2.5-mini:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/opencompass/CompassJudger-1-32B-Instruct:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 403: For account security, please complete your profile via email verification. ModelScope Magicubes is only available to verified accounts. Please refer to https://modelscope.cn/my/settings/acco"
+    },
+    "ModelScope/stepfun-ai/Step-3.5-Flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/stepfun-ai/Step-3.7-Flash:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/stepfun-ai/Step-5-Preview:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
+    },
+    "ModelScope/stepfun-ai/step3:auto": {
+      "consecutive_failures": 1,
+      "last_error": "HTTP 409: Magicubes are unavailable (exhausted or not supported for this model), and no provider API key is configured for this model. Please configure a provider API key or switch to another model."
     }
   }
 }
