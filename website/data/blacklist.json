@@ -923,12 +923,8 @@
       "blacklisted_at": "2026-12-25T16:00:21.884695+00:00"
     },
     "NVIDIA NIM/thinkingmachines/inkling-2-small": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_error": "ReadTimeout"
-    },
-    "NVIDIA NIM/thinkingmachines/inkling-2-mini": {
-      "consecutive_failures": 1,
-      "last_error": "HTTP 503: content safety screening is temporarily unavailable"
     }
   }
 }
