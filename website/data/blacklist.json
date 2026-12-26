@@ -926,10 +926,6 @@
       "consecutive_failures": 5,
       "last_error": "ReadTimeout",
       "blacklisted_at": "2026-12-26T16:41:22.703977+00:00"
-    },
-    "NVIDIA NIM/thinkingmachines/inkling-2-mini": {
-      "consecutive_failures": 1,
-      "last_error": "HTTP 503: content safety screening is temporarily unavailable"
     }
   }
 }
